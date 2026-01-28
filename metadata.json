@@ -1,0 +1,8 @@
+{
+  "name": "IIU Student Navigator",
+  "description": "An intelligent AI companion designed to assist International Islamic University students with academic queries, campus life, administrative procedures, and student support.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
